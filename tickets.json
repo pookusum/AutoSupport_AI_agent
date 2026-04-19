@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "email": "user1@test.com",
+    "order_id": "ORD123",
+    "text": "I did not receive my order, want refund"
+  },
+  {
+    "id": 2,
+    "email": "user2@test.com",
+    "order_id": "ORD456",
+    "text": "Refund not received"
+  },
+  {
+    "id": 1,
+    "email": "user1@test.com",
+    "order_id": "ORD123",
+    "text": "Order not delivered"
+  },
+  {
+    "id": 2,
+    "email": "user2@test.com",
+    "order_id": "ORD456",
+    "text": "Refund please"
+  },
+  {
+    "id": 3,
+    "email": "user3@test.com",
+    "order_id": "ORD999",
+    "text": "Where is my order?"
+  }
+]

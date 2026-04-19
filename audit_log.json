@@ -1,0 +1,1314 @@
+[
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "summary": "Refund check failed twice",
+            "priority": "high",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "summary": "Refund check failed twice",
+            "priority": "high",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "summary": "Refund check failed twice",
+            "priority": "high",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    },
+    {
+        "ticket_id": 3,
+        "steps": [],
+        "classification": {
+            "category": "general",
+            "priority": "low",
+            "confidence": 0.6
+        },
+        "final": {
+            "ticket_id": 3,
+            "summary": "Low confidence classification",
+            "priority": "medium",
+            "status": "escalated"
+        }
+    },
+    {
+        "ticket_id": 1,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 1,
+            "message": "Refund of \u20b9499 initiated."
+        }
+    },
+    {
+        "ticket_id": 2,
+        "steps": [
+            "get_customer",
+            "get_order",
+            "check_refund",
+            "issue_refund",
+            "send_reply"
+        ],
+        "classification": {
+            "category": "refund",
+            "priority": "high",
+            "confidence": 0.9
+        },
+        "final": {
+            "ticket_id": 2,
+            "message": "Refund of \u20b9299 initiated."
+        }
+    }
+]
